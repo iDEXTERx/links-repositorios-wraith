@@ -1,8 +1,8 @@
 # Links de repositórios para compartilhar
 
-Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
+Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade, com uma seção separada de comunidades e posts úteis. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
 
-Total de links públicos: **49**.
+Total de links públicos: **51**, sendo 49 repositórios e 2 comunidades/posts.
 
 | Repositório | Descrição curta |
 |---|---|
@@ -55,6 +55,15 @@ Total de links públicos: **49**.
 | [wrg32786/aigent-os](https://github.com/wrg32786/aigent-os) | Repositório público para consulta e avaliação. |
 | [yejiming/MuseAI](https://github.com/yejiming/MuseAI) | Aplicativo local de companheiro de IA e RPG |
 | [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) | Repositório público para consulta e avaliação. |
+
+## Comunidades e posts
+
+Estes itens não são repositórios. São fontes públicas para acompanhar ideias, relatos de uso e projetos da comunidade. Trate relato de usuário como pista, não como prova, e confira disponibilidade, custo e permissões antes de agir.
+
+| Fonte | Descrição curta |
+|---|---|
+| [r/MuseAgent](https://www.reddit.com/r/MuseAgent/s/fKvFAVEkWh) | Comunidade no Reddit sobre o Muse: ideias de uso, projetos, dicas e limites relatados por usuários |
+| [EchoMuse no r/homeautomation](https://www.reddit.com/r/homeautomation/s/BSXkosY2hH) | Post sobre projeto que substitui a Alexa em Echo Dot de 2ª geração e integra ao Home Assistant; exige Home Assistant rodando localmente |
 
 ## Observação
 
