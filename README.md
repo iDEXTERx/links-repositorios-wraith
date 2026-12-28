@@ -1,1 +1,61 @@
-# links-repositorios-wraith
+# Links de repositórios para compartilhar
+
+Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
+
+Total de links públicos: **49**.
+
+| Repositório | Descrição curta |
+|---|---|
+| [AdityaRaj2434/awesome-muse-ai-skills](https://github.com/AdityaRaj2434/awesome-muse-ai-skills) | Coleção de skills para Muse e outros agentes |
+| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | Repositório público para consulta e avaliação. |
+| [BayramAnnakov/claude-reflect](https://github.com/BayramAnnakov/claude-reflect) | Repositório público para consulta e avaliação. |
+| [CYH0415/muse-tuning-guide](https://github.com/CYH0415/muse-tuning-guide) | Repositório público para consulta e avaliação. |
+| [Chisiki1/muse-agent-operations-kit](https://github.com/Chisiki1/muse-agent-operations-kit) | Repositório público para consulta e avaliação. |
+| [Hoodas101/bias-correction](https://github.com/Hoodas101/bias-correction) | Repositório público para consulta e avaliação. |
+| [Hoodas101/thinking-models](https://github.com/Hoodas101/thinking-models) | Repositório público para consulta e avaliação. |
+| [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Repositório público para consulta e avaliação. |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Repositório público para consulta e avaliação. |
+| [LuoJiangYong/muse-video-skill](https://github.com/LuoJiangYong/muse-video-skill) | Repositório público para consulta e avaliação. |
+| [MuseAiBot/Top-MuseAi-Projects](https://github.com/MuseAiBot/Top-MuseAi-Projects) | Repositório público para consulta e avaliação. |
+| [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk) | Sincronização labial por IA |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Repositório público para consulta e avaliação. |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Repositório público para consulta e avaliação. |
+| [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) | Catálogo amplo de skills para agentes |
+| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | Repositório público para consulta e avaliação. |
+| [anthropics/skills](https://github.com/anthropics/skills) | Repositório público para consulta e avaliação. |
+| [browser-use/video-use](https://github.com/browser-use/video-use) | Repositório público para consulta e avaliação. |
+| [cszach/awesome-muse](https://github.com/cszach/awesome-muse) | Repositório público para consulta e avaliação. |
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | Repositório público para consulta e avaliação. |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Repositório público para consulta e avaliação. |
+| [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | Repositório público para consulta e avaliação. |
+| [iamaanahmad/everything-muse](https://github.com/iamaanahmad/everything-muse) | Guia da comunidade sobre Muse |
+| [jasonbitsmith/muse-skills](https://github.com/jasonbitsmith/muse-skills) | Catálogo de ideias de uso do Muse |
+| [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) | Repositório público para consulta e avaliação. |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | Repositório público para consulta e avaliação. |
+| [kcchien/model-thinking](https://github.com/kcchien/model-thinking) | Repositório público para consulta e avaliação. |
+| [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | Repositório público para consulta e avaliação. |
+| [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) | Repositório público para consulta e avaliação. |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Repositório público para consulta e avaliação. |
+| [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | Repositório público para consulta e avaliação. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Repositório público para consulta e avaliação. |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | Repositório público para consulta e avaliação. |
+| [read2017/learn-anything-with-AI](https://github.com/read2017/learn-anything-with-AI) | Repositório público para consulta e avaliação. |
+| [reblox01/LearnMuse](https://github.com/reblox01/LearnMuse) | Repositório público para consulta e avaliação. |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | Repositório público para consulta e avaliação. |
+| [retpara645/muse-paradox](https://github.com/retpara645/muse-paradox) | Repositório público para consulta e avaliação. |
+| [rinke-zk/muse-doctor](https://github.com/rinke-zk/muse-doctor) | Repositório público para consulta e avaliação. |
+| [rlancemartin/claude-diary](https://github.com/rlancemartin/claude-diary) | Repositório público para consulta e avaliação. |
+| [soheilmomeniii/blindspot-check](https://github.com/soheilmomeniii/blindspot-check) | Repositório público para consulta e avaliação. |
+| [sonlovinbot-team/Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film) | Repositório público para consulta e avaliação. |
+| [tianlaiyinge/cinematic-video-master](https://github.com/tianlaiyinge/cinematic-video-master) | Repositório público para consulta e avaliação. |
+| [tw93/Kami](https://github.com/tw93/Kami) | Repositório público para consulta e avaliação. |
+| [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) | Repositório público para consulta e avaliação. |
+| [wendy7756/AI-Video-Transcriber](https://github.com/wendy7756/AI-Video-Transcriber) | Repositório público para consulta e avaliação. |
+| [win4r/MuseAI-Skills](https://github.com/win4r/MuseAI-Skills) | Repositório público para consulta e avaliação. |
+| [wrg32786/aigent-os](https://github.com/wrg32786/aigent-os) | Repositório público para consulta e avaliação. |
+| [yejiming/MuseAI](https://github.com/yejiming/MuseAI) | Aplicativo local de companheiro de IA e RPG |
+| [zenstory-ai/oh-story](https://github.com/zenstory-ai/oh-story) | Repositório público para consulta e avaliação. |
+
+## Observação
+
+Esta lista é apenas um índice de links públicos. Ela não recomenda instalação automática. Avalie cada repositório antes de usar, especialmente quando houver scripts, permissões amplas, chaves de API ou custo por uso.
