@@ -2,7 +2,7 @@
 
 Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade, com uma seção separada de comunidades e posts úteis. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
 
-Total de links públicos: **54**, sendo 50 repositórios e 4 comunidades/posts.
+Total de links públicos: **55**, sendo 51 repositórios e 4 comunidades/posts.
 
 | Repositório | Descrição curta |
 |---|---|
@@ -37,6 +37,7 @@ Total de links públicos: **54**, sendo 50 repositórios e 4 comunidades/posts.
 | [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) | Repositório público para consulta e avaliação. |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Repositório público para consulta e avaliação. |
 | [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | Repositório público para consulta e avaliação. |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Leitura e busca em plataformas sociais por CLI, aguardando auditoria de uso |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Repositório público para consulta e avaliação. |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Repositório público para consulta e avaliação. |
 | [read2017/learn-anything-with-AI](https://github.com/read2017/learn-anything-with-AI) | Repositório público para consulta e avaliação. |
