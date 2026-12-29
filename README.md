@@ -2,7 +2,7 @@
 
 Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade, com uma seção separada de comunidades e posts úteis. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
 
-Total de links públicos: **53**, sendo 49 repositórios e 4 comunidades/posts.
+Total de links públicos: **54**, sendo 50 repositórios e 4 comunidades/posts.
 
 | Repositório | Descrição curta |
 |---|---|
@@ -45,6 +45,7 @@ Total de links públicos: **53**, sendo 49 repositórios e 4 comunidades/posts.
 | [retpara645/muse-paradox](https://github.com/retpara645/muse-paradox) | Repositório público para consulta e avaliação. |
 | [rinke-zk/muse-doctor](https://github.com/rinke-zk/muse-doctor) | Repositório público para consulta e avaliação. |
 | [rlancemartin/claude-diary](https://github.com/rlancemartin/claude-diary) | Repositório público para consulta e avaliação. |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Skills de LinkedIn aguardando auditoria de uso |
 | [soheilmomeniii/blindspot-check](https://github.com/soheilmomeniii/blindspot-check) | Repositório público para consulta e avaliação. |
 | [sonlovinbot-team/Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film) | Repositório público para consulta e avaliação. |
 | [tianlaiyinge/cinematic-video-master](https://github.com/tianlaiyinge/cinematic-video-master) | Repositório público para consulta e avaliação. |
