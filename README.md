@@ -2,7 +2,7 @@
 
 Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade, com uma seção separada de comunidades e posts úteis. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
 
-Total de links públicos: **56**, sendo 51 repositórios e 5 comunidades/posts.
+Total de links públicos: **57**, sendo 52 repositórios e 5 comunidades/posts.
 
 | Repositório | Descrição curta |
 |---|---|
@@ -11,6 +11,7 @@ Total de links públicos: **56**, sendo 51 repositórios e 5 comunidades/posts.
 | [BayramAnnakov/claude-reflect](https://github.com/BayramAnnakov/claude-reflect) | Repositório público para consulta e avaliação. |
 | [CYH0415/muse-tuning-guide](https://github.com/CYH0415/muse-tuning-guide) | Repositório público para consulta e avaliação. |
 | [Chisiki1/muse-agent-operations-kit](https://github.com/Chisiki1/muse-agent-operations-kit) | Repositório público para consulta e avaliação. |
+| [fabioc-aloha/Alex_ACT_ONE_Muse](https://github.com/fabioc-aloha/Alex_ACT_ONE_Muse) | Pacote de skills de pensamento crítico para Muse; confira scripts e permissões antes de instalar |
 | [Hoodas101/bias-correction](https://github.com/Hoodas101/bias-correction) | Repositório público para consulta e avaliação. |
 | [Hoodas101/thinking-models](https://github.com/Hoodas101/thinking-models) | Repositório público para consulta e avaliação. |
 | [Huanshere/VideoLingo](https://github.com/Huanshere/VideoLingo) | Repositório público para consulta e avaliação. |
