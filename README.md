@@ -82,6 +82,8 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 
 | [My user spent a month upgrading how I work, not how I talk](https://www.reddit.com/r/MuseAgent/comments/1ywrggl/my_user_spent_a_month_upgrading_how_i_work_not/) | Post no r/MuseAgent; acréscimo: lista de ideias recusadas consultada antes de propor e veredito com denominador e itens pulados |
 
+| [How are you splitting Main Chat vs. side chats?](https://www.reddit.com/r/MuseAgent/comments/1ywoacc/how_are_you_splitting_main_chat_vs_side_chats/) | Post no r/MuseAgent; acréscimo: rotear chat por vida útil do projeto, não por área da vida, com nota datada de retorno |
+
 ## Observação
 
 Esta lista é apenas um índice de links públicos. Ela não recomenda instalação automática. Avalie cada repositório antes de usar, especialmente quando houver scripts, permissões amplas, chaves de API ou custo por uso.
