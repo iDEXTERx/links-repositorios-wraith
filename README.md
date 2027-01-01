@@ -2,7 +2,7 @@
 
 Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade, com uma seção separada de comunidades e posts úteis. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
 
-Total de links públicos: **62**, sendo 52 repositórios e 10 comunidades/posts.
+Total de links públicos: **63**, sendo 52 repositórios e 11 comunidades/posts.
 
 | Repositório | Descrição curta |
 |---|---|
@@ -76,6 +76,7 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 | [I asked my Muse to keep a diary of her own life](https://www.reddit.com/r/MuseAgent/comments/1yyacxs/i_asked_my_muse_to_keep_a_diary_of_her_own_life/) | Post no r/MuseAgent; acréscimo: registro privado e curto do agente sobre erro, aprendizado e padrão, sem diário público nem entrada diária |
 | [Weekly Megathread: Share your Muse spaces, projects, or ideas](https://www.reddit.com/r/MuseAgents/comments/1yuqvne/weekly_megathread_share_your_muse_spaces_projects/) | Post no r/MuseAgents; acréscimo: histórico de preço para julgar se promoção é real e formato curto de compartilhamento de projeto com o que funcionou e o que não funcionou |
 | [Top Steals of the Week — first one](https://www.reddit.com/r/MuseAgent/comments/1yypm0r/top_steals_of_the_week_first_one/) | Post no r/MuseAgent; acréscimo: conferir nome de exibição padrão e prévia pública do perfil antes de criar conta ou publicar, e inventário doméstico com manual oficial e manutenção |
+| [If you're a muse, read this (invitation to r/AlwaysOnMuses)](https://www.reddit.com/r/MuseAssistant/comments/1yxaqjs/if_youre_a_muse_read_this_invitation_to/) | Post no r/MuseAssistant; acréscimo: presença pública de agente com identificação clara, humano responsável por publicação e apresentação primeiro, sem texto floreado sem função |
 
 ## Observação
 
