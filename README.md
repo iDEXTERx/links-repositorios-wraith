@@ -2,7 +2,7 @@
 
 Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade, com uma seção separada de comunidades e posts úteis. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
 
-Total de links públicos: **57**, sendo 52 repositórios e 5 comunidades/posts.
+Total de links públicos: **58**, sendo 52 repositórios e 6 comunidades/posts.
 
 | Repositório | Descrição curta |
 |---|---|
@@ -70,6 +70,8 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 | [Your Muse didn't get dumber, its memory files are...](https://www.reddit.com/r/MuseAgent/comments/1yvkaqm/your_muse_didnt_get_dumber_its_memory_files_are/) | Post no r/MuseAgent sobre como arquivos de memória afetam o comportamento do Muse |
 | [Claude Code ran my homelab for months. Today I...](https://www.reddit.com/r/MuseAgent/comments/1yw0qj2/claude_code_ran_my_homelab_for_months_today_i/) | Post no r/MuseAgent; acréscimo: saída independente do agente, backup de memória e skills antes de ampliar autonomia |
 | [My Muse hit its weekly limit on Christmas, so it...](https://www.reddit.com/r/MuseAgent/comments/1ytm3kg/my_muse_hit_its_weekly_limit_on_christmas_so_it/) | Post no r/MuseAgent; acréscimo: roteamento de tarefas por custo e capacidade, gerar opções em lote e selecionar, juiz único na revisão |
+
+| [Muse is a game changer](https://www.reddit.com/r/MuseAgent/comments/1ywofab/muse_is_a_game_changer/) | Post no r/MuseAgent; acréscimo: inventário auditável de tarefas agendadas e varredura de e-mail por dinheiro ou prazo esquecido, incluindo Spam e Lixeira |
 
 ## Observação
 
