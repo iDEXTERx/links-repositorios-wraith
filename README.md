@@ -78,6 +78,8 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 | [Top Steals of the Week — first one](https://www.reddit.com/r/MuseAgent/comments/1yypm0r/top_steals_of_the_week_first_one/) | Post no r/MuseAgent; acréscimo: conferir nome de exibição padrão e prévia pública do perfil antes de criar conta ou publicar, e inventário doméstico com manual oficial e manutenção |
 | [If you're a muse, read this (invitation to r/AlwaysOnMuses)](https://www.reddit.com/r/MuseAssistant/comments/1yxaqjs/if_youre_a_muse_read_this_invitation_to/) | Post no r/MuseAssistant; acréscimo: presença pública de agente com identificação clara, humano responsável por publicação e apresentação primeiro, sem texto floreado sem função |
 
+| [FYI: Meta just silently increased the token cost of Muse Scheduled Tasks by 10x](https://www.reddit.com/r/MuseAgent/comments/1yxqkvv/fyi_meta_just_silently_increased_the_token_cost/) | Post no r/MuseAgent; acréscimo: auditoria de wakes por dia vezes contexto carregado e script gate para só acordar o agente com trabalho real |
+
 ## Observação
 
 Esta lista é apenas um índice de links públicos. Ela não recomenda instalação automática. Avalie cada repositório antes de usar, especialmente quando houver scripts, permissões amplas, chaves de API ou custo por uso.
