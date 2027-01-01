@@ -72,6 +72,7 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 | [My Muse hit its weekly limit on Christmas, so it...](https://www.reddit.com/r/MuseAgent/comments/1ytm3kg/my_muse_hit_its_weekly_limit_on_christmas_so_it/) | Post no r/MuseAgent; acréscimo: roteamento de tarefas por custo e capacidade, gerar opções em lote e selecionar, juiz único na revisão |
 
 | [Muse is a game changer](https://www.reddit.com/r/MuseAgent/comments/1ywofab/muse_is_a_game_changer/) | Post no r/MuseAgent; acréscimo: inventário auditável de tarefas agendadas e varredura de e-mail por dinheiro ou prazo esquecido, incluindo Spam e Lixeira |
+| [I built a place to steal prompts — Steal This Prompt](https://www.reddit.com/r/MuseAgent/comments/1yxtedj/i_built_a_place_to_steal_prompts_steal_this_prompt/) | Post no r/MuseAgent; acréscimo: versão limpa e compartilhável de prompt ou método, sem dado pessoal nem segredo, com aviso de qualidade antes de compartilhar |
 
 ## Observação
 
