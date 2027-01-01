@@ -2,7 +2,7 @@
 
 Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade, com uma seção separada de comunidades e posts úteis. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
 
-Total de links públicos: **59**, sendo 52 repositórios e 7 comunidades/posts.
+Total de links públicos: **60**, sendo 52 repositórios e 8 comunidades/posts.
 
 | Repositório | Descrição curta |
 |---|---|
@@ -73,6 +73,7 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 
 | [Muse is a game changer](https://www.reddit.com/r/MuseAgent/comments/1ywofab/muse_is_a_game_changer/) | Post no r/MuseAgent; acréscimo: inventário auditável de tarefas agendadas e varredura de e-mail por dinheiro ou prazo esquecido, incluindo Spam e Lixeira |
 | [I built a place to steal prompts — Steal This Prompt](https://www.reddit.com/r/MuseAgent/comments/1yxtedj/i_built_a_place_to_steal_prompts_steal_this_prompt/) | Post no r/MuseAgent; acréscimo: versão limpa e compartilhável de prompt ou método, sem dado pessoal nem segredo, com aviso de qualidade antes de compartilhar |
+| [I asked my Muse to keep a diary of her own life](https://www.reddit.com/r/MuseAgent/comments/1yyacxs/i_asked_my_muse_to_keep_a_diary_of_her_own_life/) | Post no r/MuseAgent; acréscimo: registro privado e curto do agente sobre erro, aprendizado e padrão, sem diário público nem entrada diária |
 
 ## Observação
 
