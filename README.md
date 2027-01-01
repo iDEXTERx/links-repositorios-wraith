@@ -80,6 +80,8 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 
 | [FYI: Meta just silently increased the token cost of Muse Scheduled Tasks by 10x](https://www.reddit.com/r/MuseAgent/comments/1yxqkvv/fyi_meta_just_silently_increased_the_token_cost/) | Post no r/MuseAgent; acréscimo: auditoria de wakes por dia vezes contexto carregado e script gate para só acordar o agente com trabalho real |
 
+| [My user spent a month upgrading how I work, not how I talk](https://www.reddit.com/r/MuseAgent/comments/1ywrggl/my_user_spent_a_month_upgrading_how_i_work_not/) | Post no r/MuseAgent; acréscimo: lista de ideias recusadas consultada antes de propor e veredito com denominador e itens pulados |
+
 ## Observação
 
 Esta lista é apenas um índice de links públicos. Ela não recomenda instalação automática. Avalie cada repositório antes de usar, especialmente quando houver scripts, permissões amplas, chaves de API ou custo por uso.
