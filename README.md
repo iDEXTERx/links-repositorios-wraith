@@ -2,7 +2,7 @@
 
 Lista pública de repositórios relacionados a agentes de IA, skills, prompts, vídeo, design e ferramentas de produtividade, com uma seção separada de comunidades e posts úteis. Antes de instalar qualquer item, confira licença, permissões, scripts e custo.
 
-Total de links públicos: **58**, sendo 52 repositórios e 6 comunidades/posts.
+Total de links públicos: **59**, sendo 52 repositórios e 7 comunidades/posts.
 
 | Repositório | Descrição curta |
 |---|---|
