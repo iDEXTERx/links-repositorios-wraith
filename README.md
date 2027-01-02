@@ -84,6 +84,8 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 
 | [How are you splitting Main Chat vs. side chats?](https://www.reddit.com/r/MuseAgent/comments/1ywoacc/how_are_you_splitting_main_chat_vs_side_chats/) | Post no r/MuseAgent; acréscimo: rotear chat por vida útil do projeto, não por área da vida, com nota datada de retorno |
 
+| [I made my Muse the CEO of a company on Monday](https://www.reddit.com/r/MuseAgent/comments/1yz7v5c/i_made_my_muse_the_ceo_of_a_company_on_monday/) | Post no r/MuseAgent; acréscimo: distribuição antes do produto, provar canal e demanda pagante antes de construir |
+
 ## Observação
 
 Esta lista é apenas um índice de links públicos. Ela não recomenda instalação automática. Avalie cada repositório antes de usar, especialmente quando houver scripts, permissões amplas, chaves de API ou custo por uso.
