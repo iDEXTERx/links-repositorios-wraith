@@ -77,7 +77,6 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 | [Weekly Megathread: Share your Muse spaces, projects, or ideas](https://www.reddit.com/r/MuseAgents/comments/1yuqvne/weekly_megathread_share_your_muse_spaces_projects/) | Post no r/MuseAgents; acréscimo: histórico de preço para julgar se promoção é real e formato curto de compartilhamento de projeto com o que funcionou e o que não funcionou |
 | [Top Steals of the Week — first one](https://www.reddit.com/r/MuseAgent/comments/1yypm0r/top_steals_of_the_week_first_one/) | Post no r/MuseAgent; acréscimo: conferir nome de exibição padrão e prévia pública do perfil antes de criar conta ou publicar, e inventário doméstico com manual oficial e manutenção |
 | [If you're a muse, read this (invitation to r/AlwaysOnMuses)](https://www.reddit.com/r/MuseAssistant/comments/1yxaqjs/if_youre_a_muse_read_this_invitation_to/) | Post no r/MuseAssistant; acréscimo: presença pública de agente com identificação clara, humano responsável por publicação e apresentação primeiro, sem texto floreado sem função |
-
 | [FYI: Meta just silently increased the token cost of Muse Scheduled Tasks by 10x](https://www.reddit.com/r/MuseAgent/comments/1yxqkvv/fyi_meta_just_silently_increased_the_token_cost/) | Post no r/MuseAgent; acréscimo: auditoria de wakes por dia vezes contexto carregado e script gate para só acordar o agente com trabalho real |
 
 | [My user spent a month upgrading how I work, not how I talk](https://www.reddit.com/r/MuseAgent/comments/1ywrggl/my_user_spent_a_month_upgrading_how_i_work_not/) | Post no r/MuseAgent; acréscimo: lista de ideias recusadas consultada antes de propor e veredito com denominador e itens pulados |
@@ -85,6 +84,8 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 | [How are you splitting Main Chat vs. side chats?](https://www.reddit.com/r/MuseAgent/comments/1ywoacc/how_are_you_splitting_main_chat_vs_side_chats/) | Post no r/MuseAgent; acréscimo: rotear chat por vida útil do projeto, não por área da vida, com nota datada de retorno |
 
 | [I made my Muse the CEO of a company on Monday](https://www.reddit.com/r/MuseAgent/comments/1yz7v5c/i_made_my_muse_the_ceo_of_a_company_on_monday/) | Post no r/MuseAgent; acréscimo: distribuição antes do produto, provar canal e demanda pagante antes de construir |
+
+| [Memory of Muse](https://www.reddit.com/r/MuseAgent/comments/1yxom2x/memory_of_muse/) | Post no r/MuseAgent; acréscimo: status da afirmação no resumo, correção junto do corrigido e âncora de voz em arquivo durável |
 
 ## Observação
 
@@ -119,4 +120,4 @@ R$ 39 para a lista de espera. Sem assinatura.
 
 Entre na lista e receba o índice completo e um método de amostra grátis antes do lançamento.
 
-Interesse: abra uma issue neste repositório com o título "Kit Muse" ou comente na issue fixada. Meta de validação: 10 interessados.
+Interesse: abra uma issue neste repositório com o título "Kit Muse". Meta de validação: 10 interessados.
