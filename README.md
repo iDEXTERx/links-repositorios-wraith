@@ -87,6 +87,8 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 
 | [Memory of Muse](https://www.reddit.com/r/MuseAgent/comments/1yxom2x/memory_of_muse/) | Post no r/MuseAgent; acréscimo: status da afirmação no resumo, correção junto do corrigido e âncora de voz em arquivo durável |
 
+| [Muse can already create native apps](https://www.reddit.com/r/MuseAgent/comments/1yz8x8b/muse_can_already_create_native_appsso_why_isnt/) | Post no r/MuseAgent; acréscimo: app nativo sob demanda para uso próprio, com freio de função e confiança de distribuição |
+
 ## Observação
 
 Esta lista é apenas um índice de links públicos. Ela não recomenda instalação automática. Avalie cada repositório antes de usar, especialmente quando houver scripts, permissões amplas, chaves de API ou custo por uso.
