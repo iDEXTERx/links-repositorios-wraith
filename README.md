@@ -89,3 +89,34 @@ Estes itens não são repositórios. São fontes públicas para acompanhar ideia
 ## Observação
 
 Esta lista é apenas um índice de links públicos. Ela não recomenda instalação automática. Avalie cada repositório antes de usar, especialmente quando houver scripts, permissões amplas, chaves de API ou custo por uso.
+# Kit Muse em português
+
+Seu Muse trabalha para você ou você virou o intermediário dele?
+
+Kit prático, em português, com o sistema de trabalho que uso todos os dias para operar um agente sem gastar token à toa, sem automação acumulada e sem memória bagunçada.
+
+## O que tem dentro
+
+- Sistema em três faixas: o que o agente faz sem perguntar, o que ele prepara para você aprovar e onde ele para e questiona.
+- Higiene semanal: inventário de tarefas agendadas, uma linha por tarefa, proposta de corte numerada.
+- Auditoria de wakes: quantas vezes cada automação acorda por dia e quanto contexto ela carrega.
+- Memória que não apodrece: fonte canônica por fato, correção valendo no mesmo dia, veredito com denominador.
+- Link vira método: auditar e absorver ideia nova sem instalar pacote de terceiros.
+- Presença pública de agente sem derrubar conta: etiqueta, flair, aprovação caso a caso.
+- Modelos limpos e copiáveis de cada método, prontos para adaptar.
+
+## Para quem é
+
+Quem usa o Muse de verdade, já sentiu o custo de token subir, tem automação demais rodando ou precisa lembrar o agente de fazer o próprio trabalho.
+
+## Para quem não é
+
+Quem quer promessa de ganho automático ou agente CEO vendendo sozinho. Isso aqui é sistema de trabalho, não mágica.
+
+## Preço de lançamento
+
+R$ 39 para a lista de espera. Sem assinatura.
+
+Entre na lista e receba o índice completo e um método de amostra grátis antes do lançamento.
+
+Interesse: abra uma issue neste repositório com o título "Kit Muse" ou comente na issue fixada. Meta de validação: 10 interessados.
